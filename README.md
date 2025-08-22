@@ -1,3 +1,3 @@
 # otp-tool
-New otp tool for browsers
+New otp bypass tool for browsers, works like magic
 https://dub.sh/gXJhAzJ
